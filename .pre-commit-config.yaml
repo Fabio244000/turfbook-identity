@@ -13,7 +13,7 @@ repos:
       - id: debug-statements
 
   - repo: https://github.com/astral-sh/ruff-pre-commit
-    rev: v0.15.17
+    rev: v0.17.6
     hooks:
       - id: ruff
         args: [ --fix ]
@@ -25,7 +25,7 @@ repos:
       - id: actionlint
 
   - repo: https://github.com/zizmorcore/zizmor-pre-commit
-    rev: v1.32.0
+    rev: v1.33.1
     hooks:
       - id: zizmor
         # pedantic: also rejects broad permissions (write-all); --no-progress is the hook's default.
